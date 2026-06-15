@@ -1,0 +1,21 @@
+﻿检查时间,项目,状态,说明
+2026-06-11 20:43:27,目录：outputs/signals,通过,目录存在
+2026-06-11 20:43:27,目录：outputs/stats,通过,目录存在
+2026-06-11 20:43:27,目录：outputs/reports,通过,目录存在
+2026-06-11 20:43:27,目录：outputs/injury,通过,目录存在
+2026-06-11 20:43:27,目录：outputs/logs,通过,目录存在
+2026-06-11 20:43:27,目录：models,通过,目录存在
+2026-06-11 20:43:27,主胜模型文件,通过,文件存在：models/home_win_lgb.pkl
+2026-06-11 20:43:27,淘汰赛主胜模型,通过,文件存在：models/knockout_home_vs_not.pkl
+2026-06-11 20:43:27,淘汰赛平客模型,通过,文件存在：models/knockout_draw_vs_away.pkl
+2026-06-11 20:43:27,战意校准模型,通过,文件存在：models/morale_adjustment_model.pkl
+2026-06-11 20:43:27,让分大小球模型,通过,文件存在：models/handicap_totals_model.pkl
+2026-06-11 20:43:27,赛程赔率文件,通过,fixture_with_odds.csv | 61 行
+2026-06-11 20:43:27,今日比赛文件,通过,today_matches.csv | 61 行
+2026-06-11 20:43:27,信号文件,通过,outputs/signals/today_signals.csv | 43 行
+2026-06-11 20:43:27,兼容日报文件,通过,outputs/signals/daily_signals_report.csv | 43 行
+2026-06-11 20:43:27,综合回测脚本,通过,文件存在：world_cup_full_backtest.py
+2026-06-11 20:43:27,赛果记录文件,通过,outputs/stats/match_result.csv | 2 行
+2026-06-11 20:43:27,伤停数据,通过,outputs/injury/team_injury_data.csv | 69 行
+2026-06-11 20:43:27,小组积分表,通过,world_cup_group_table.csv | 41 行
+2026-06-11 20:43:27,邮件环境变量,提醒,"未配置：['SMTP_USER', 'SMTP_PASSWORD', 'RECEIVER_EMAIL']；不影响本地预测，但邮件推送会跳过"

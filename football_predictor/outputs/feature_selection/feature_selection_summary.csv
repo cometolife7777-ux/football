@@ -1,0 +1,4 @@
+﻿model,feature_count,auc
+base,6,0.7397967410273921
+enhanced_all,19,0.7416557591623036
+enhanced_filtered,19,0.7401263373548826
